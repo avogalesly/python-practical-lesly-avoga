@@ -1,0 +1,22 @@
+"name:",Lesly Avoga
+"Admission number:",T006\304013\2024
+
+|file\discription|
+|------|-------------|
+| `integer.py` | Integer variables and arithmetic operations. |
+| `float.py` | Float variables and decimal calculations. |
+| `boolean.py` | Boolean variables and comparison operators. |
+| `string.py` | String concatenation, indexing, slicing, and methods. |
+| `list.py` | List creation, modification, and iteration. |
+| `tuple.py` | Tuple creation, access, and immutability demonstration. |
+| `set.py` | Set operations: add, remove, duplicate removal. |
+| `dictionary.py` | Dictionary representing a student, with access and update. |
+| `selection.py` | if, if‑else, if‑elif‑else examples (pass/fail, even/odd, largest). |
+| `looping.py` | for and while loops (1‑20, multiplication table, sum, evens). |
+| `builtin_functions.py` | Demonstration of 10+ built‑in functions. |
+| `user_defined_functions.py` | Custom functions: add, area, prime, factorial, display student. |
+| `lambda_functions.py` | Lambda functions for add, multiply, sorted, filter, map. |
+| `classes.py` | Student class with three objects. |
+| `class_variables.py` | Class variable shared by all instances. |
+| `class_methods.py` | Class with constructor, class variable, and class method. |
+```

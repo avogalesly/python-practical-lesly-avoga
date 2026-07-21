@@ -1,0 +1,28 @@
+#demostrate atleast 10 built in functions
+
+numbers = (5,2,9,1,7)
+text = "hello world"
+
+#len()
+print("len(numbers) =",len(numbers))
+#max()
+print("max(numbers) =",max(numbers))
+#min()
+print("min(numbers) =",min(numbers))
+#sum()
+print("min(numbers) =",min(numbers))
+#type()
+print("type(numbers)=",type(numbers))
+#sorted()
+print("sorted(numbers)=",sorted(numbers))
+#ads()
+print("abs(-10)=",abs(-10))
+#round()
+print("round(3.14159,2)=",round(3.14159,2))
+#input()-prompt user(commented to avoid blocking)
+   #name = input("enter name")
+   #print("hello",name)
+   #10.print()
+print("this is the print()function")
+#additional()
+print("isinstance(5, int) =",isinstance(5,int))

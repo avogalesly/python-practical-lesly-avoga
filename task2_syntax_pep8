@@ -1,0 +1,21 @@
+#zen principals
+#1"simple is better than complex"
+#2"code should be easy to read and understand"
+
+#declare variables using snake_case
+student_name = "alice"
+student_age = 22
+student_grade = "A"
+is_enrolled = True
+subjects = ["math","english","science"]
+
+  #demonstrate atleast three diffrent variable assignment
+#1.string assignment
+first_name = "Lesly"
+#integer assignment
+age = 22
+#boolean assignment
+has_license = False
+
+#print variables to demonstrate
+print(f"mane:{first_name},age:{age},has license:{has_license}")
